@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DroneX — soluções aéreas inteligentes em Canoas, RS.">
+  <title>DroneX — Serviços com Drones</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: linear-gradient(to bottom, #e6f0fa, #b3d9ff); }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    .animate-fade-in-up { animation: fadeInUp .8s ease-out forwards; }
+    .animate-float { animation: float 3s ease-in-out infinite; }
+    .animate-pulse-slow { animation: pulse 2s ease-in-out infinite; }
+    .hero-bg {
+      background: url("https://dronestore.com.br/wp-content/uploads/2023/04/mavic-3-classic-kv.jpg") center/cover;
+    }
+    .modern-btn {
+      background: linear-gradient(90deg, #0ea5e9, #2563eb);
+      transition: transform .3s, box-shadow .3s;
+    }
+    .modern-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(37, 99, 235, .35);
+    }
+    .card-shadow {
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+      transition: transform .35s, box-shadow .35s;
+    }
+    .card-shadow:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, .15);
+    }
+    .navbar-scrolled {
+      background: rgba(219, 234, 254, .92);
+      backdrop-filter: blur(10px);
+    }
+    [data-animation] { opacity: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; }
+      [data-animation] { opacity: 1; }
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 overflow-x-hidden">
+  <nav id="navbar" class="bg-blue-100 p-4 md:p-6 sticky top-0 z-50 shadow-lg transition-all">
+    <div class="container mx-auto flex flex-wrap justify-between items-center gap-4">
+      <a href="#home" class="text-2xl md:text-3xl font-bold flex items-center">
+        <i class="fas fa-helicopter mr-2 animate-pulse-slow text-blue-500"></i>DroneX
+      </a>
+      <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm md:text-base">
+        <li><a href="#home" class="hover:text-blue-600">Início</a></li>
+        <li><a href="#servicos" class="hover:text-blue-600">Serviços</a></li>
+        <li><a href="#sobre" class="hover:text-blue-600">Sobre</a></li>
+        <li><a href="#contato" class="hover:text-blue-600">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero-bg min-h-[calc(100vh-80px)] flex items-center justify-center relative">
+      <div class="absolute inset-0 bg-black/45"></div>
+      <div class="text-center px-6 relative z-10 animate-fade-in-up text-white">
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 drop-shadow-2xl">DroneX</h1>
+        <p class="text-xl md:text-2xl mb-8 drop-shadow-md">Soluções Aéreas Inteligentes</p>
+        <div class="animate-float mb-8"><i class="fas fa-helicopter text-6xl text-sky-400"></i></div>
+        <a href="#contato" class="modern-btn px-10 py-4 rounded-full text-xl font-semibold inline-block">
+          <i class="fas fa-rocket mr-2"></i>Comece agora
+        </a>
+      </div>
+    </section>
+
+    <section id="servicos" class="py-20 bg-blue-50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-blue-700" data-animation>Nossos Serviços</h2>
+        <div class="grid md:grid-cols-3 gap-10">
+          <article class="card-shadow bg-blue-100 p-8 rounded-2xl text-blue-800" data-animation>
+            <i class="fas fa-map-marked-alt text-4xl text-blue-500 block text-center mb-4"></i>
+            <h3 class="text-2xl font-semibold mb-4 text-center">Mapeamento Aéreo</h3>
+            <p class="text-blue-700">Mapas precisos para agricultura, construção e planejamento urbano.</p>
+          </article>
+          <article class="card-shadow bg-blue-100 p-8 rounded-2xl text-blue-800" data-animation>
+            <i class="fas fa-search text-4xl text-blue-500 block text-center mb-4"></i>
+            <h3 class="text-2xl font-semibold mb-4 text-center">Inspeções Aéreas</h3>
+            <p class="text-blue-700">Inspeções seguras em torres, pontes, telhados e turbinas eólicas.</p>
+          </article>
+          <article class="card-shadow bg-blue-100 p-8 rounded-2xl text-blue-800" data-animation>
+            <i class="fas fa-video text-4xl text-blue-500 block text-center mb-4"></i>
+            <h3 class="text-2xl font-semibold mb-4 text-center">Filmagens Aéreas</h3>
+            <p class="text-blue-700">Imagens de alta qualidade para eventos, marketing e produções audiovisuais.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="py-20 bg-blue-200">
+      <div class="container mx-auto px-4 text-center" data-animation>
+        <h2 class="text-4xl md:text-5xl font-bold mb-12 text-blue-700">Sobre a DroneX</h2>
+        <p class="text-lg text-blue-800 max-w-4xl mx-auto leading-relaxed">
+          Somos especialistas em <strong>soluções aéreas inteligentes</strong> com drones profissionais.
+          Utilizamos tecnologia de ponta para entregar resultados precisos e eficientes.
+        </p>
+        <div class="mt-12 flex flex-wrap justify-center gap-12">
+          <div><strong class="text-3xl text-blue-600 block">50+</strong><span>Projetos</span></div>
+          <div><strong class="text-3xl text-blue-600 block">24h</strong><span>Resposta</span></div>
+          <div><strong class="text-3xl text-blue-600 block">100%</strong><span>Satisfação</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="py-20 bg-blue-50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-blue-700" data-animation>Entre em Contato</h2>
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+          <div class="space-y-6" data-animation>
+            <div class="bg-blue-100 p-6 rounded-2xl">
+              <h3 class="text-xl font-semibold mb-3 text-blue-800"><i class="fas fa-phone mr-3 text-blue-500"></i>Telefone</h3>
+              <a href="tel:+5551981515663" class="text-blue-700 hover:text-blue-600">(51) 98151-5663</a>
+            </div>
+            <div class="bg-blue-100 p-6 rounded-2xl">
+              <h3 class="text-xl font-semibold mb-3 text-blue-800"><i class="fas fa-envelope mr-3 text-blue-500"></i>E-mail</h3>
+              <a href="mailto:dronexoficialrs@gmail.com" class="text-blue-700 hover:text-blue-600 break-all">dronexoficialrs@gmail.com</a>
+            </div>
+            <div class="bg-blue-100 p-6 rounded-2xl">
+              <h3 class="text-xl font-semibold mb-3 text-blue-800"><i class="fas fa-map-marker-alt mr-3 text-blue-500"></i>Localização</h3>
+              <p class="text-blue-700">Canoas, RS</p>
+            </div>
+          </div>
+
+          <form id="contact-form" class="bg-blue-100 p-8 rounded-2xl space-y-4" data-animation>
+            <h3 class="text-2xl font-semibold mb-6 text-center text-blue-800">Envie sua mensagem</h3>
+            <input type="text" id="nome" placeholder="Seu nome" class="w-full p-4 border border-blue-300 rounded-lg" required>
+            <input type="email" id="email" placeholder="Seu e-mail" class="w-full p-4 border border-blue-300 rounded-lg" required>
+            <textarea id="mensagem" placeholder="Sua mensagem" rows="4" class="w-full p-4 border border-blue-300 rounded-lg" required></textarea>
+            <button type="submit" class="modern-btn text-white px-8 py-4 rounded-full text-lg font-semibold w-full">
+              <i class="fab fa-whatsapp mr-2"></i>Enviar pelo WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-blue-200 text-blue-800 p-6 text-center">
+    <p>&copy; <span id="year"></span> DroneX. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", () => navbar.classList.toggle("navbar-scrolled", scrollY > 50));
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("animate-fade-in-up");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .1 });
+    document.querySelectorAll("[data-animation]").forEach(element => observer.observe(element));
+
+    document.getElementById("contact-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const nome = document.getElementById("nome").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const mensagem = document.getElementById("mensagem").value.trim();
+      const texto = `Olá, sou ${nome}. Meu e-mail é ${email}.%0A%0A${encodeURIComponent(mensagem)}`;
+      window.open(`https://wa.me/5551981515663?text=${texto}`, "_blank", "noopener,noreferrer");
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
